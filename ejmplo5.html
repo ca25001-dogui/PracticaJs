@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Objetos</h1>
+    <ul id="lista"></ul>
+    <script>
+        var obj = {id:1, nombre: "Coca-Cola", precio: 1.25, imagenUrl: "https://laconstancia.com/wp-content/uploads/2021/12/3.-Lata-Sabor-Sin-Azucar-237ml.png"};
+        var productos = [
+            {id:2, nombre: "Margarita Mirasol", precio: 1.75, imagenUrl: "https://latorremx.vtexassets.com/arquivos/ids/183745-800-450?v=638210000152230000&width=800&height=450&aspect=true"},
+            {id:3, nombre: "Playstation 1", precio: 20.50, imagenUrl: "https://gmedia.playstation.com/is/image/SIEPDC/30th-anniversary-ps1-timeline-image-block-01-en-11oct24?$facebook$"},
+            {id:4, nombre: "Nintendo DS", precio: 35.50, imagenUrl: "https://i5.walmartimages.com/asr/d7ba3766-210d-47fc-abbf-1324d6e0dc20.b1764e529b13a7f0f740675387020ac9.jpeg"}
+        ];
+
+        productos.push(obj);
+
+        productos.forEach (x  => {
+            var salida = `<li>
+                          <b>Id:</b> ${x.id} </br>
+                          <b>Nombre:</b> ${x.nombre} </br>
+                          <b>Precio:</b> ${x.precio} </br> 
+                          <img src="${x.imagenUrl}" height="150" />
+
+                          </li>`;
+                document.getElementById('lista').innerHTML += salida;
+        });
+    </script>
+</body>
+</html>
